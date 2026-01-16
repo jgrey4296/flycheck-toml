@@ -7,9 +7,9 @@
 (website-url "https://github.com/jgrey4296/flycheck-toml")
 (keywords )
 
-(package-file "src/flycheck-toml.el")
+(package-descriptor "flycheck-toml-pkg.el")
+(files  "src/flycheck-toml.el")
 
-(script "test" "echo \"Error: no test specified\" && exit 1")
 
 (source "gnu")
 (source "melpa")
